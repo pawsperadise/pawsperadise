@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paws Paradise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #fdf6ec;
+      --warm: #f4e3c7;
+      --brown: #7a4f2e;
+      --dark: #2e1b0e;
+      --accent: #d4844a;
+      --green: #5a7a50;
+      --text: #3d2b1a;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+    }
+
+    /* ── HERO ── */
+    header {
+      background: linear-gradient(160deg, #7a4f2e 0%, #d4844a 60%, #f4e3c7 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "🐾";
+      font-size: 18rem;
+      position: absolute;
+      opacity: 0.07;
+      top: -2rem;
+      right: -3rem;
+      pointer-events: none;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 10vw, 5.5rem);
+      color: #fff;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      text-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    }
+
+    .logo span { color: var(--warm); }
+
+    .tagline {
+      margin-top: 1rem;
+      font-size: clamp(1rem, 3vw, 1.3rem);
+      color: rgba(255,255,255,0.88);
+      font-weight: 300;
+      letter-spacing: 0.05em;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: 2.4rem;
+      padding: 1rem 2.4rem;
+      background: #fff;
+      color: var(--brown);
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+
+    .cta-btn:hover, .cta-btn:focus {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(0,0,0,0.22);
+    }
+
+    /* ── SERVICES ── */
+    .services {
+      padding: 5rem 1.5rem;
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      color: var(--brown);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-sub {
+      color: #9e7b5a;
+      font-size: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 2rem 1.5rem;
+      box-shadow: 0 4px 20px rgba(122,79,46,0.08);
+      transition: transform 0.18s;
+    }
+
+    .card:hover { transform: translateY(-4px); }
+
+    .card-icon { font-size: 2.6rem; margin-bottom: 0.8rem; }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--brown);
+      margin-bottom: 0.4rem;
+    }
+
+    .card p { font-size: 0.93rem; color: #7a6050; line-height: 1.6; }
+
+    /* ── BOOKING SECTION ── */
+    .booking {
+      background: var(--warm);
+      padding: 5rem 1.5rem;
+      text-align: center;
+    }
+
+    .booking .section-title { color: var(--dark); }
+
+    .book-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 1.1rem 3rem;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(212,132,74,0.35);
+      transition: background 0.18s, transform 0.18s;
+    }
+
+    .book-btn:hover, .book-btn:focus {
+      background: var(--brown);
+      transform: translateY(-3px);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.88rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <p class="logo">Paws<span> Paradise</span></p>
+    <p class="tagline">Where every pet is treated like family 🐾</p>
+    <a href="https://calendly.com/pawsperadise" target="_blank" rel="noopener" class="cta-btn">Book an Appointment</a>
+  </header>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Professional care your pets deserve</p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🛁</div>
+        <h3>Grooming</h3>
+        <p>Full baths, haircuts, nail trims, and more to keep your pet looking great.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏡</div>
+        <h3>Boarding</h3>
+        <p>Safe, comfortable overnight stays so your pet is happy while you're away.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🦮</div>
+        <h3>Dog Walking</h3>
+        <p>Daily walks and exercise to keep your pup healthy and energized.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">❤️</div>
+        <h3>Pet Sitting</h3>
+        <p>In-home visits and care so your pet stays comfortable in their own space.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking">
+    <h2 class="section-title">Ready to Book?</h2>
+    <p class="section-sub" style="color:#7a6050; margin-top:0.5rem;">Choose a time that works for you — it only takes a minute.</p>
+    <a href="https://calendly.com/pawsperadise" target="_blank" rel="noopener" class="book-btn">📅 Schedule Now</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Paws Paradise &nbsp;|&nbsp; <a href="https://calendly.com/pawsperadise" target="_blank">Book Online</a></p>
+  </footer>
+
+</body>
+</html>
