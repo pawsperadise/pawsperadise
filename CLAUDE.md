@@ -27,9 +27,18 @@ Warm, trustworthy, slightly premium. Pet owners are our friends, not customers.
 Copy is concise, confident, never salesy. Bilingual market (EN + PT).
 
 ### Logo
-When a logo URL or Canva asset ID is provided at the start of an ad session,
-upload it via `upload-asset-from-url` and save the returned asset_id as the
-session logo asset. Insert it into every design.
+Both logos are already uploaded to Canva — use these asset IDs directly, no
+re-upload needed:
+
+| Variant | Canva asset_id | Use when |
+|---------|---------------|----------|
+| Colour (teal + orange) | `MAHK5xzNXfI` | Light / cream backgrounds |
+| White transparent | `MAHK546Rv8U` | Dark / teal backgrounds |
+
+Source files: `assets/logo-colour.png` and `assets/logo-white.png`
+
+Always insert the logo into every design via an `insert_fill` or `update_fill`
+editing operation after generating the candidate.
 
 ---
 
